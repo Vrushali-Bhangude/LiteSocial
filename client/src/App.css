@@ -1,0 +1,10 @@
+@font-face {
+    font-family: "LiteSocialFont";
+    src: url("./fonts/VT323-Regular.ttf");
+}
+
+*{
+  padding: 0;
+  margin: 0;
+  font-family:"LiteSocialFont";
+}
